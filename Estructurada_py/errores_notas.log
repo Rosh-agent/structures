@@ -1,0 +1,31 @@
+2026-12-03 11:24:09,592 - ERROR - No se  pude convetir la entrada a numero: '11'
+Traceback (most recent call last):
+  File "c:\Users\roger\Documents\Python\Estructurada_py\00-pruebas.py", line 18, in <module>
+    raise ValueError("La nota debe estar entre 0 y 10.")
+ValueError: La nota debe estar entre 0 y 10.
+2026-12-03 11:24:10,789 - ERROR - No se  pude convetir la entrada a numero: '11'
+Traceback (most recent call last):
+  File "c:\Users\roger\Documents\Python\Estructurada_py\00-pruebas.py", line 18, in <module>
+    raise ValueError("La nota debe estar entre 0 y 10.")
+ValueError: La nota debe estar entre 0 y 10.
+2026-12-03 11:24:13,584 - ERROR - No se  pude convetir la entrada a numero: '11'
+Traceback (most recent call last):
+  File "c:\Users\roger\Documents\Python\Estructurada_py\00-pruebas.py", line 18, in <module>
+    raise ValueError("La nota debe estar entre 0 y 10.")
+ValueError: La nota debe estar entre 0 y 10.
+2026-12-03 11:24:16,163 - ERROR - No se  pude convetir la entrada a numero: '11'
+Traceback (most recent call last):
+  File "c:\Users\roger\Documents\Python\Estructurada_py\00-pruebas.py", line 18, in <module>
+    raise ValueError("La nota debe estar entre 0 y 10.")
+ValueError: La nota debe estar entre 0 y 10.
+2026-12-03 11:29:15,441 - ERROR - No se  pude convetir la entrada a numero: '15'
+Traceback (most recent call last):
+  File "c:\Users\roger\Documents\Python\Estructurada_py\00-pruebas.py", line 18, in <module>
+    raise ValueError("La nota debe estar entre 0 y 10.")
+ValueError: La nota debe estar entre 0 y 10.
+2026-12-03 11:29:18,734 - ERROR - No se  pude convetir la entrada a numero: '15'
+Traceback (most recent call last):
+  File "c:\Users\roger\Documents\Python\Estructurada_py\00-pruebas.py", line 18, in <module>
+    raise ValueError("La nota debe estar entre 0 y 10.")
+ValueError: La nota debe estar entre 0 y 10.
+2026-12-03 11:33:21,402 - WARNING - La nota ingresada no está en el rango permitido: 15.0
