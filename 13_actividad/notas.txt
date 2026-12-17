@@ -1,0 +1,11 @@
+Nombre: Ana
+Nota 1: 7
+Nota 2: 9
+
+Nombre: Luis
+Nota 1: 6
+Nota 2: 8
+
+Nombre: María
+Nota 1: 9
+Nota 2: 10

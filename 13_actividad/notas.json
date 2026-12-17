@@ -1,0 +1,17 @@
+[
+    {
+        "nombre": "Ana",
+        "nota1": 7,
+        "nota2": 9
+    },
+    {
+        "nombre": "Luis",
+        "nota1": 6,
+        "nota2": 8
+    },
+    {
+        "nombre": "María",
+        "nota1": 9,
+        "nota2": 10
+    }
+]

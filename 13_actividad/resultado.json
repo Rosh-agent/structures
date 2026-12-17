@@ -1,0 +1,20 @@
+[
+  {
+    "nombre": "Ana",
+    "nota1": 7.0,
+    "nota2": 9.0,
+    "promedio": 8.0
+  },
+  {
+    "nombre": "Luis",
+    "nota1": 6.0,
+    "nota2": 8.0,
+    "promedio": 7.0
+  },
+  {
+    "nombre": "María",
+    "nota1": 9.0,
+    "nota2": 10.0,
+    "promedio": 9.5
+  }
+]

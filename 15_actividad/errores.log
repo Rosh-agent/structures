@@ -1,0 +1,7 @@
+2026-12-07 23:29:19,672 - ERROR - Archivo notas.xlsx - Regla: columnas obligatorias - 'Falta la columna nombre'
+2026-12-07 23:32:33,835 - ERROR - Fila 5 - Regla: validación de campos - Campo obligatorio ausente
+2026-12-07 23:32:33,835 - ERROR - Fila 6 - Regla: validación de campos - could not convert string to float: 'hola'
+2026-12-07 23:33:33,474 - ERROR - Fila 5 - Regla: Campo obligatorio - Motivo: Campo obligatorio ausente
+2026-12-07 23:33:33,475 - ERROR - Fila 6 - Regla: Tipo de dato de la nota - Motivo: could not convert string to float: 'hola'
+2026-12-07 23:34:33,900 - ERROR - Fila 5 - Regla: Campo obligatorio - Motivo: Campo obligatorio ausente
+2026-12-07 23:34:33,900 - ERROR - Fila 6 - Regla: Tipo de dato de la nota - Motivo: could not convert string to float: 'hola'
